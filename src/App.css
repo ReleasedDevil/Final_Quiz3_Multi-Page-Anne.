@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eaf4fb;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1565c0;
+  padding: 14px 32px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.links {
+  display: flex;
+  gap: 10px;
+}
+
+.link {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  transition: background-color 0.2s;
+}
+
+.link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 2px solid #bbdefb;
+  border-radius: 16px;
+  padding: 36px 32px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.card h1 {
+  font-size: 24px;
+  color: #1565c0;
+  margin-bottom: 14px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.footer {
+  text-align: center;
+  padding: 16px;
+  font-size: 12px;
+  color: #999;
+  background-color: #eaf4fb;
+}
